@@ -2,13 +2,20 @@
 
 **Live demo:** https://chandrasen74.github.io/Minecraft-in-html/  
 **Repository:** https://github.com/Chandrasen74/Minecraft-in-html
+![Demo GIF of Minecraft-in-html](demo.gif)
 
-## Screenshots
+<details>
+<summary>Static screenshots</summary>
+
 ![Screenshot 1](screenshot-1.jpg)
 ![Screenshot 2](screenshot-2.jpg)
 ![Screenshot 3](screenshot-3.jpg)
 ![Screenshot 4](screenshot-4.jpg)
 
+
+</details>
+
+![Screenshot 2](screenshot-2.jpg)
 ## Overview
 `Minecraft-in-html` is a Minecraft-inspired voxel sandbox running in the browser (HTML/CSS/JS).
 - **Primary language:** HTML
