@@ -15,7 +15,6 @@
 
 </details>
 
-![Screenshot 2](screenshot-2.jpg)
 ## Overview
 `Minecraft-in-html` is a Minecraft-inspired voxel sandbox running in the browser (HTML/CSS/JS).
 - **Primary language:** HTML
